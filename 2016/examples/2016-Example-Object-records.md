@@ -1,5 +1,4 @@
-```
-#!python
+```python
 
 """This is an example on how to work with object records, aka attached records.
 """
