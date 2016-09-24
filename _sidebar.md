@@ -1,8 +1,8 @@
 **DLibrary for VW2017**
 
 - [Home](home)
-- [API](2017/api)
-- [Examples](2017/examples)
+- [API](2017-API-dlibrary)
+- [Examples](2017-Examples)
 
 **PREVIOUS VERSIONS**
 
