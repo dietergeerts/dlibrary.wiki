@@ -7,7 +7,7 @@
 **PREVIOUS VERSIONS**
 
 - VW2016 
-    - [API](2016/api)
-    - [Examples](2016/examples)
+    - [API](2016-API-dlibrary)
+    - [Examples](2016-Examples)
 - VW2015
-    - [API](2015-api-index)
+    - [API](2015-API-dlibrary)
