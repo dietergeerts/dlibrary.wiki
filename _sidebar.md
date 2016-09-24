@@ -10,4 +10,4 @@
     - [API](2016/api)
     - [Examples](2016/examples)
 - VW2015
-    - [API](2015/api)
+    - [API](2015/api/index)
