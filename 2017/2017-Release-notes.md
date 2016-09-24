@@ -10,8 +10,7 @@ We'll give examples where appropriate, and also try to elaborate on the change a
 > A record definition is the type of record you're looking for, so expecting that instead of a name ensures that the 
 > name really does lead to a record definition. You can use the **`ObjectRepository`** to retrieve it.
 
-```
-#!python
+```python
 
 my_record_definition = ObjectRepository().get('MyRecordName')
 found_objects = Criteria().has_record(my_record_definition).get()
@@ -62,8 +61,7 @@ found_objects = Criteria().has_record(my_record_definition).get()
 > class: `create`, which you can use instead. This to reflect all other objects, which will eventually all have a 
 > `create` method.
 
-```
-#!python
+```python
 
 my_symbol_definition = ObjectRepository().get('MySymbolDefinitionName')
 new_symbol = Symbol.create(my_symbol_definition, (0, 0), 45)
@@ -105,8 +103,7 @@ new_symbol = Symbol.create(my_symbol_definition, (0, 0), 45)
 > Although you shouldn't use it directly, this correction is needed for paths comming from older vs functions. Making
 > it a decorator make the code more readable, and other modules can now use it because it's a public decorator.
 
-```
-#!python
+```python
 
 @CorrectVsFilepath()
 def method_that_returns_path() -> str
@@ -145,8 +142,7 @@ decorators.**
 > a form of feedback, which is given before or after something has been run (function), and could be the result of it.
 > Because of now using decorators, it's easier to track your feedback and it doesn't dirty your main code.
 
-```
-#!python
+```python
 
 # First clear the script message palette.
 # Then run the function completely.
@@ -173,8 +169,7 @@ def run() -> str:
 > some sort of cleanup done, or resetting parameters. These callbacks will return the current version or user_id. For 
 > convenience, the alerts have been moved to the `dialogs_predefined` module, for those that want to use them.
 
-```
-#!python
+```python
 
 def my_feedback_function(data: str):
     pass
@@ -200,8 +195,7 @@ def run():
 
 > This has its own decorator now, so the code is contained and can easily be setup.
 
-```
-#!python
+```python
 
 @ActivePluginFontStyleEnabled()
 def run():
@@ -221,8 +215,7 @@ def run():
 > They aren't exclusively to the active plugin. They are object properties. So we've added an **`instance`** property
 > to the **`ActivePlugin`** class to get the instance, which will have these properties.
 
-```
-#!python
+```python
 
 my_instance = ActivePlugin().instance
 my_instance.origin = (100, 100)
@@ -241,8 +234,7 @@ my_instance.rotation = 45
 >
 > If you need reset args (only for event-enabled plugins), you can use the **`OnActivePluginReset`** decorator.
 
-```
-#!python
+```python
 
 def my_reset_callback(data: int):
     pass
